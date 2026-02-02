@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: tradingflow
+    database: tradingflow
+    schema: public
+    tables:
+      - name: crypto_prices
+      - name: exchange_rates
